@@ -1,15 +1,7 @@
-# Python
 .venv/
 __pycache__/
 *.pyc
 .pytest_cache/
-
-# IDE
 .idea/
-
-# Saídas geradas
 *.dot
 *.png
-
-# Arquivo de teste do antivírus (gerado por script)
-samples/eicar.bin
