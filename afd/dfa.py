@@ -91,10 +91,7 @@ class DFA:
         return len(self.delta)
 
     # ---- visualizacao (Graphviz) -----------------------------------
-    def to_dot(self, show_fail: bool = False, full: bool = False) -> str:
-        """show_fail: setas tracejadas de falha. full: desenha tambem as transicoes
-        de retorno (agrupadas por origem/destino). Transicoes que voltam a q0 nao
-        sao desenhadas: todo simbolo nao mostrado leva a q0."""
+    def to_dot(self, show_fail: bool = False) -> str:
         def lbl(b: int) -> str:
             ch = chr(b)
             if ch.isprintable() and ch not in '"\\ ':
@@ -115,15 +112,5 @@ class DFA:
         if show_fail:
             for s in range(1, self.num_states):
                 lines.append(f"  q{s} -> q{self.fail[s]} [style=dashed, color=gray];")
-        if full:
-            grupos: Dict[Tuple[int, int], List[str]] = {}
-            for s in range(self.num_states):
-                for c in range(ALPHABET):
-                    t = self.delta[s][c]
-                    if t != 0 and self.depth[t] != self.depth[s] + 1:  # retorno
-                        grupos.setdefault((s, t), []).append(lbl(c))
-            for (s, t), syms in sorted(grupos.items()):
-                lines.append(f'  q{s} -> q{t} [label="{",".join(syms)}", '
-                             f'style=dashed, color=gray40, fontcolor=gray40];')
         lines.append("}")
         return "\n".join(lines)

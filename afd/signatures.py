@@ -7,8 +7,6 @@ strong=False -> indicio fraco; so conta como suspeito com >= WEAK_THRESHOLD
 from dataclasses import dataclass
 from typing import List
 
-# Revisao T07: nenhum falso positivo nas amostras da T06; limite mantido em 2.
-# Limitacao: scripts e ferramentas legitimas com 2 indicios sao marcados.
 WEAK_THRESHOLD = 2
 
 
