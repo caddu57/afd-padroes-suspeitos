@@ -1,0 +1,190 @@
+{
+  "nome": "barreto",
+  "data": "2026-11-29T23:09:06",
+  "semente": 2026,
+  "repeticoes": 5,
+  "maquina": {
+    "so": "Linux-7.3.6-1-cachyos-x86_64-with-glibc2.44",
+    "cpu": "AMD Ryzen 7 7735HS with Radeon Graphics",
+    "nucleos": 16,
+    "ram_gb": 14.9,
+    "python": "3.14.10",
+    "implementacao": "CPython"
+  },
+  "testes": {
+    "codigo_saida": 0,
+    "resumo": "49 passed in 1.63s",
+    "passaram": 49,
+    "falharam": 0
+  },
+  "estados_x_assinaturas": {
+    "assinaturas_reais": [
+      {
+        "assinaturas": 1,
+        "estados": 35,
+        "tempo_construcao_s": 0.0018668969996724627
+      },
+      {
+        "assinaturas": 2,
+        "estados": 50,
+        "tempo_construcao_s": 0.0027755290002460242
+      },
+      {
+        "assinaturas": 3,
+        "estados": 53,
+        "tempo_construcao_s": 0.0029252520007503335
+      },
+      {
+        "assinaturas": 4,
+        "estados": 71,
+        "tempo_construcao_s": 0.003968169000472699
+      },
+      {
+        "assinaturas": 5,
+        "estados": 90,
+        "tempo_construcao_s": 0.0051350090006963
+      },
+      {
+        "assinaturas": 6,
+        "estados": 107,
+        "tempo_construcao_s": 0.0061071809996064985
+      },
+      {
+        "assinaturas": 7,
+        "estados": 120,
+        "tempo_construcao_s": 0.006817727000452578
+      },
+      {
+        "assinaturas": 8,
+        "estados": 134,
+        "tempo_construcao_s": 0.007557409999208176
+      },
+      {
+        "assinaturas": 9,
+        "estados": 146,
+        "tempo_construcao_s": 0.008300948000396602
+      },
+      {
+        "assinaturas": 10,
+        "estados": 163,
+        "tempo_construcao_s": 0.009083842000109144
+      },
+      {
+        "assinaturas": 11,
+        "estados": 180,
+        "tempo_construcao_s": 0.009994767000534921
+      }
+    ],
+    "padroes_sinteticos_8_bytes": [
+      {
+        "padroes": 10,
+        "estados": 81,
+        "tempo_construcao_s": 0.00455692950026787
+      },
+      {
+        "padroes": 50,
+        "estados": 395,
+        "tempo_construcao_s": 0.023497030500038818
+      },
+      {
+        "padroes": 100,
+        "estados": 787,
+        "tempo_construcao_s": 0.046054510500198376
+      },
+      {
+        "padroes": 500,
+        "estados": 3723,
+        "tempo_construcao_s": 0.23639151750012388
+      },
+      {
+        "padroes": 1000,
+        "estados": 7241,
+        "tempo_construcao_s": 0.46699068550015
+      }
+    ]
+  },
+  "afn_x_afd": [
+    {
+      "padroes": 5,
+      "estados_afn": 41,
+      "estados_afd_subconjuntos": 41,
+      "estados_afd_direto": 41,
+      "iguais": true
+    },
+    {
+      "padroes": 10,
+      "estados_afn": 81,
+      "estados_afd_subconjuntos": 81,
+      "estados_afd_direto": 81,
+      "iguais": true
+    },
+    {
+      "padroes": 20,
+      "estados_afn": 161,
+      "estados_afd_subconjuntos": 161,
+      "estados_afd_direto": 161,
+      "iguais": true
+    },
+    {
+      "padroes": 50,
+      "estados_afn": 401,
+      "estados_afd_subconjuntos": 395,
+      "estados_afd_direto": 395,
+      "iguais": true
+    }
+  ],
+  "tempo_x_tamanho": [
+    {
+      "tamanho_mb": 1,
+      "tempo_s": 0.31767735199991876,
+      "mb_por_s": 3.15,
+      "suspeito": true,
+      "matches": [
+        [
+          "EICAR-Test-File",
+          524349
+        ]
+      ],
+      "checksum_matches": "e49cb69f72a4ee42"
+    },
+    {
+      "tamanho_mb": 2,
+      "tempo_s": 0.34613681500013627,
+      "mb_por_s": 5.78,
+      "suspeito": true,
+      "matches": [
+        [
+          "EICAR-Test-File",
+          1048637
+        ]
+      ],
+      "checksum_matches": "c5189defcf092722"
+    },
+    {
+      "tamanho_mb": 4,
+      "tempo_s": 0.553683610999542,
+      "mb_por_s": 7.22,
+      "suspeito": true,
+      "matches": [
+        [
+          "EICAR-Test-File",
+          2097213
+        ]
+      ],
+      "checksum_matches": "c5855d6387b54f29"
+    },
+    {
+      "tamanho_mb": 8,
+      "tempo_s": 1.1064647319999494,
+      "mb_por_s": 7.23,
+      "suspeito": true,
+      "matches": [
+        [
+          "EICAR-Test-File",
+          4194365
+        ]
+      ],
+      "checksum_matches": "59e95bd0bf53aa6c"
+    }
+  ]
+}
