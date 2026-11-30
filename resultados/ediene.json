@@ -1,6 +1,6 @@
 {
   "nome": "ediene",
-  "data": "2026-11-29T22:58:22",
+  "data": "2026-11-30T00:15:09",
   "semente": 2026,
   "repeticoes": 5,
   "maquina": {
@@ -13,8 +13,8 @@
   },
   "testes": {
     "codigo_saida": 0,
-    "resumo": "42 passed in 0.19s",
-    "passaram": 42,
+    "resumo": "49 passed in 0.99s",
+    "passaram": 49,
     "falharam": 0
   },
   "estados_x_assinaturas": {
@@ -22,84 +22,84 @@
       {
         "assinaturas": 1,
         "estados": 35,
-        "tempo_construcao_s": 0.0007011000125203282
+        "tempo_construcao_s": 0.0011002999963238835
       },
       {
         "assinaturas": 2,
         "estados": 50,
-        "tempo_construcao_s": 0.0009076000133063644
+        "tempo_construcao_s": 0.0009859000274445862
       },
       {
         "assinaturas": 3,
         "estados": 53,
-        "tempo_construcao_s": 0.0009650999854784459
+        "tempo_construcao_s": 0.0015229999844450504
       },
       {
         "assinaturas": 4,
         "estados": 71,
-        "tempo_construcao_s": 0.0015346999862231314
+        "tempo_construcao_s": 0.0015770999889355153
       },
       {
         "assinaturas": 5,
         "estados": 90,
-        "tempo_construcao_s": 0.0016764999891165644
+        "tempo_construcao_s": 0.0032833000004757196
       },
       {
         "assinaturas": 6,
         "estados": 107,
-        "tempo_construcao_s": 0.0020477999933063984
+        "tempo_construcao_s": 0.002330999996047467
       },
       {
         "assinaturas": 7,
         "estados": 120,
-        "tempo_construcao_s": 0.0022345999896060675
+        "tempo_construcao_s": 0.003516600001603365
       },
       {
         "assinaturas": 8,
         "estados": 134,
-        "tempo_construcao_s": 0.002511200000299141
+        "tempo_construcao_s": 0.002687800006242469
       },
       {
         "assinaturas": 9,
         "estados": 146,
-        "tempo_construcao_s": 0.002851899975212291
+        "tempo_construcao_s": 0.002742699987720698
       },
       {
         "assinaturas": 10,
         "estados": 163,
-        "tempo_construcao_s": 0.0032017999910749495
+        "tempo_construcao_s": 0.0032783000206109136
       },
       {
         "assinaturas": 11,
         "estados": 180,
-        "tempo_construcao_s": 0.00343440001597628
+        "tempo_construcao_s": 0.003288000007160008
       }
     ],
     "padroes_sinteticos_8_bytes": [
       {
         "padroes": 10,
         "estados": 81,
-        "tempo_construcao_s": 0.0014811000000918284
+        "tempo_construcao_s": 0.0014852500025881454
       },
       {
         "padroes": 50,
         "estados": 395,
-        "tempo_construcao_s": 0.008187599989469163
+        "tempo_construcao_s": 0.008094000004348345
       },
       {
         "padroes": 100,
         "estados": 787,
-        "tempo_construcao_s": 0.01700384999276139
+        "tempo_construcao_s": 0.01819634999264963
       },
       {
         "padroes": 500,
         "estados": 3723,
-        "tempo_construcao_s": 0.0845782499818597
+        "tempo_construcao_s": 0.09355469998263288
       },
       {
         "padroes": 1000,
         "estados": 7241,
-        "tempo_construcao_s": 0.18714115000329912
+        "tempo_construcao_s": 0.17422935001377482
       }
     ]
   },
@@ -136,8 +136,8 @@
   "tempo_x_tamanho": [
     {
       "tamanho_mb": 1,
-      "tempo_s": 0.1006383000058122,
-      "mb_por_s": 9.94,
+      "tempo_s": 0.08738569999695756,
+      "mb_por_s": 11.44,
       "suspeito": true,
       "matches": [
         [
@@ -149,8 +149,8 @@
     },
     {
       "tamanho_mb": 2,
-      "tempo_s": 0.18192529998486862,
-      "mb_por_s": 10.99,
+      "tempo_s": 0.18011329998262227,
+      "mb_por_s": 11.1,
       "suspeito": true,
       "matches": [
         [
@@ -162,8 +162,8 @@
     },
     {
       "tamanho_mb": 4,
-      "tempo_s": 0.36630709999008104,
-      "mb_por_s": 10.92,
+      "tempo_s": 0.3508839000132866,
+      "mb_por_s": 11.4,
       "suspeito": true,
       "matches": [
         [
@@ -175,8 +175,8 @@
     },
     {
       "tamanho_mb": 8,
-      "tempo_s": 0.7442892999970354,
-      "mb_por_s": 10.75,
+      "tempo_s": 0.6962676999974065,
+      "mb_por_s": 11.49,
       "suspeito": true,
       "matches": [
         [
