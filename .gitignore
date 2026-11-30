@@ -9,7 +9,5 @@ __pycache__/
 
 # Saídas geradas
 *.dot
-*.png
-
 # Arquivo de teste do antivírus (gerado por script)
 samples/eicar.bin
