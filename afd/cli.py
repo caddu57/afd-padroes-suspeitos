@@ -14,12 +14,20 @@ def main(argv=None) -> int:
     ap.add_argument("--dot", metavar="SAIDA.dot",
                     help="exporta o AFD (Graphviz) e sai; ex.: dot -Tpng SAIDA.dot -o afd.png")
     ap.add_argument("--fail", action="store_true", help="com --dot, desenha tambem os links de falha")
+    ap.add_argument("--completo", action="store_true",
+                    help="com --dot, desenha tambem as transicoes de retorno")
+    ap.add_argument("--padroes", nargs="+", metavar="P",
+                    help="com --dot, usa estes padroes de texto (ex.: he she his hers) "
+                         "em vez das assinaturas; gera um AFD pequeno para figuras")
     args = ap.parse_args(argv)
 
     if args.dot:
-        dfa = DFA({s.name: s.pattern for s in SIGNATURES}, ignore_case=True)
+        if args.padroes:
+            dfa = DFA({p: p.encode() for p in args.padroes})
+        else:
+            dfa = DFA({s.name: s.pattern for s in SIGNATURES}, ignore_case=True)
         with open(args.dot, "w", encoding="utf-8") as f:
-            f.write(dfa.to_dot(show_fail=args.fail))
+            f.write(dfa.to_dot(show_fail=args.fail, full=args.completo))
         print(f"AFD com {dfa.num_states} estados salvo em {args.dot}")
         return 0
 
