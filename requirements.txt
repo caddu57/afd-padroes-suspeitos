@@ -1,5 +1,6 @@
 # Dependencias do projeto. O pacote afd usa somente a biblioteca padrao.
-# Instalacao:  pip install -r requirements.txt
+# Instalacao:  
+pip install -r requirements.txt
 
 # Testes (tests/ e bench.py --com-testes)
 pytest
