@@ -7,7 +7,7 @@
     "so": "Windows-11-10.0.26300-SP0",
     "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
     "nucleos": 12,
-    "ram_gb": null,
+    "ram_gb": 15.6,
     "python": "3.14.2",
     "implementacao": "CPython"
   },
