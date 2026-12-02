@@ -4,4 +4,5 @@ __pycache__/
 .pytest_cache/
 .idea/
 *.dot
-*.png
+# Arquivo de teste do antivírus (gerado por script)
+samples/eicar.bin

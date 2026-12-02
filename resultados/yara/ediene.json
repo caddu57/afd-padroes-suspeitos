@@ -1,0 +1,157 @@
+{
+  "nome": "ediene",
+  "data": "2026-11-30T00:28:13",
+  "semente": 2026,
+  "repeticoes": 5,
+  "maquina": {
+    "so": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "cpu": "Intel(R) Core(TM) 5 210H",
+    "nucleos": 12,
+    "ram_gb": 7.6,
+    "python": "3.14.4",
+    "implementacao": "CPython"
+  },
+  "yara": "4.5.4",
+  "construcao_s": {
+    "afd": 0.0022705609999320586,
+    "yara": 0.0021900710003137647
+  },
+  "deteccoes": [
+    {
+      "caso": "todas_as_assinaturas",
+      "deteccoes_afd": 11,
+      "deteccoes_yara": 11,
+      "suspeito_afd": true,
+      "suspeito_yara": true,
+      "iguais": true,
+      "so_afd": [],
+      "so_yara": []
+    },
+    {
+      "caso": "maiusculas_e_minusculas",
+      "deteccoes_afd": 8,
+      "deteccoes_yara": 8,
+      "suspeito_afd": true,
+      "suspeito_yara": true,
+      "iguais": true,
+      "so_afd": [],
+      "so_yara": []
+    },
+    {
+      "caso": "repetidas",
+      "deteccoes_afd": 33,
+      "deteccoes_yara": 33,
+      "suspeito_afd": true,
+      "suspeito_yara": true,
+      "iguais": true,
+      "so_afd": [],
+      "so_yara": []
+    },
+    {
+      "caso": "limpo",
+      "deteccoes_afd": 0,
+      "deteccoes_yara": 0,
+      "suspeito_afd": false,
+      "suspeito_yara": false,
+      "iguais": true,
+      "so_afd": [],
+      "so_yara": []
+    },
+    {
+      "caso": "samples/eicar.bin",
+      "deteccoes_afd": 1,
+      "deteccoes_yara": 1,
+      "suspeito_afd": true,
+      "suspeito_yara": true,
+      "iguais": true,
+      "so_afd": [],
+      "so_yara": []
+    },
+    {
+      "caso": "samples/exemplo_binario.exe",
+      "deteccoes_afd": 2,
+      "deteccoes_yara": 2,
+      "suspeito_afd": true,
+      "suspeito_yara": true,
+      "iguais": true,
+      "so_afd": [],
+      "so_yara": []
+    },
+    {
+      "caso": "samples/limpo.bat",
+      "deteccoes_afd": 0,
+      "deteccoes_yara": 0,
+      "suspeito_afd": false,
+      "suspeito_yara": false,
+      "iguais": true,
+      "so_afd": [],
+      "so_yara": []
+    },
+    {
+      "caso": "samples/limpo.bin",
+      "deteccoes_afd": 0,
+      "deteccoes_yara": 0,
+      "suspeito_afd": false,
+      "suspeito_yara": false,
+      "iguais": true,
+      "so_afd": [],
+      "so_yara": []
+    },
+    {
+      "caso": "samples/limpo.vbs",
+      "deteccoes_afd": 0,
+      "deteccoes_yara": 0,
+      "suspeito_afd": false,
+      "suspeito_yara": false,
+      "iguais": true,
+      "so_afd": [],
+      "so_yara": []
+    },
+    {
+      "caso": "samples/script_exemplo.bat",
+      "deteccoes_afd": 2,
+      "deteccoes_yara": 2,
+      "suspeito_afd": true,
+      "suspeito_yara": true,
+      "iguais": true,
+      "so_afd": [],
+      "so_yara": []
+    },
+    {
+      "caso": "samples/script_exemplo.vbs",
+      "deteccoes_afd": 2,
+      "deteccoes_yara": 2,
+      "suspeito_afd": true,
+      "suspeito_yara": true,
+      "iguais": true,
+      "so_afd": [],
+      "so_yara": []
+    }
+  ],
+  "tempo_x_tamanho": [
+    {
+      "tamanho_mb": 1,
+      "afd_s": 0.04992839600026855,
+      "yara_s": 0.0012404089998199197,
+      "iguais": true
+    },
+    {
+      "tamanho_mb": 2,
+      "afd_s": 0.10064783000007083,
+      "yara_s": 0.004013393999684922,
+      "iguais": true
+    },
+    {
+      "tamanho_mb": 4,
+      "afd_s": 0.2021074099998259,
+      "yara_s": 0.004905694999706611,
+      "iguais": true
+    },
+    {
+      "tamanho_mb": 8,
+      "afd_s": 0.39673378799989223,
+      "yara_s": 0.010208165999756602,
+      "iguais": true
+    }
+  ]
+}

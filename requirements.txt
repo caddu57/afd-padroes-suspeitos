@@ -1,1 +1,14 @@
+# Dependencias do projeto. O pacote afd usa somente a biblioteca padrao.
+# Instalacao:  
+pip install -r requirements.txt
+
+# Testes (tests/ e bench.py --com-testes)
 pytest
+
+# Graficos dos experimentos (graficos.py)
+matplotlib
+
+# Comparacao com o YARA (comparar_yara.py)
+# Se a compilacao falhar por causa do OpenSSL (visto com Python 3.14 no Linux),
+# compile o yara-python 4.5.4 sem OpenSSL antes de rodar este arquivo.
+yara-python==4.5.4
